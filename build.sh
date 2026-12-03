@@ -61,6 +61,8 @@ if [[ -n "${ANDROID_BUILD_TOOLS:-}" && -n "${ANDROID_JAR:-}" ]]; then
   # target sdk 28 on purpose: preinstalled legacy overlays may touch non-overlayable framework values
   build_apk framework "$ROOT/overlays/framework/AndroidManifest.xml" "$FWRES" "$WORK/HopebreakerFramework.apk" "" 28
   build_apk systemui "$ROOT/overlays/systemui/AndroidManifest.xml" "$ROOT/overlays/systemui/res" "$WORK/HopebreakerSystemUI.apk" "" 28
+  build_apk lockscreen-systemui "$ROOT/overlays/lockscreen-systemui/AndroidManifest.xml" "$ROOT/overlays/lockscreen-systemui/res" "$WORK/HopebreakerLockscreen.apk" "" 28
+  build_apk lockscreen-framework "$ROOT/overlays/lockscreen-framework/AndroidManifest.xml" "$ROOT/overlays/lockscreen-framework/res" "$WORK/HopebreakerFonts.apk" "" 28
   step "icon pack"
   build_apk icons "$ROOT/icons/AndroidManifest.xml" "$ROOT/icons/pack/res" "$DIST/hopebreakerOS-Icons.apk" "$ROOT/icons/pack/assets" 34
 else
@@ -89,6 +91,15 @@ if [[ -f "$WORK/HopebreakerFramework.apk" ]]; then
   cp "$WORK/HopebreakerFramework.apk" "$WORK/HopebreakerSystemUI.apk" "$o/"
   cp "$ROOT/wallpapers/"wallpaper_*.png "$WORK/mod-ui/wallpapers/"
   module ui hopebreaker-ui-magisk.zip
+fi
+
+if [[ -f "$WORK/HopebreakerLockscreen.apk" ]]; then
+  step "magisk: lock screen"
+  o="$WORK/mod-lockscreen/system/product/overlay"; mkdir -p "$o"
+  cp "$WORK/HopebreakerLockscreen.apk" "$WORK/HopebreakerFonts.apk" "$o/"
+  cp "$ROOT/fonts/GamestationDisplay-zexG.otf" "$WORK/mod-lockscreen/HopebreakerDisplay.otf"
+  cp "$ROOT/fonts/OFL-Gamestation.txt" "$WORK/mod-lockscreen/"
+  module lockscreen hopebreaker-lockscreen-magisk.zip
 fi
 
 step "magisk: sounds"

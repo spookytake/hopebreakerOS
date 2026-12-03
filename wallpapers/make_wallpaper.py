@@ -72,15 +72,13 @@ def main_wall():
 
 
 def lock_wall():
+    """lock screen: the clock sits top-centre, so the art stays on the edges"""
     img, d = base(2)
-    vertical(img, "起動", 300, S // 2, 330, sx=0.82, fill=RED)
-    f = font("GamestationDisplay-zexG.otf", 64)
-    x0, _, x1, _ = d.textbbox((0, 0), "hopebreakerOS", font=f)
-    d.text(((S - (x1 - x0)) // 2 - x0, 1120), "hopebreakerOS", font=f, fill=WHITE)
-    fs = font("GamestationText-RL1l.otf", 28)
-    s = "PRESS  X  TO CONTINUE"
-    x0, _, x1, _ = d.textbbox((0, 0), s, font=fs)
-    d.text(((S - (x1 - x0)) // 2 - x0, 1220), s, font=fs, fill=GREY)
+    vertical(img, "起動", 170, 1150, 380, sx=0.82, fill=RED)   # inside both portrait and landscape crops
+    dm = diamond(1.1, size=220, low=5)
+    img.paste(dm, (390, 960), dm)
+    f = font("GamestationText-RL1l.otf", 26)
+    d.text((390, 1200), "hopebreakerOS", font=f, fill=GREY)
     return scanlines(img)
 
 

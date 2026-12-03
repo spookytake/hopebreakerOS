@@ -1,0 +1,6 @@
+id=hopebreaker_lockscreen
+name=hopebreakerOS Lock Screen
+version=v1
+versionCode=1
+author=spookytake
+description=Gamestation clock + headlines, PRESS [X] TO CONTINUE instead of "swipe up", terminal-style lock screen texts.

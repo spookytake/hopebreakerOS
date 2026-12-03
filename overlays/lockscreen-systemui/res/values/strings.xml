@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- hopebreakerOS lock screen texts. Format arguments (%s) must stay. -->
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="keyguard_unlock">PRESS [X] TO CONTINUE</string>
+    <string name="keyguard_retry">bad expression: try again</string>
+    <string name="keyguard_plugged_in"><xliff:g id="percentage">%s</xliff:g> // CHARGING</string>
+    <string name="keyguard_plugged_in_charging_fast"><xliff:g id="percentage">%s</xliff:g> // CHARGING FAST</string>
+    <string name="keyguard_plugged_in_charging_slowly"><xliff:g id="percentage">%s</xliff:g> // CHARGING SLOW</string>
+    <string name="keyguard_enter_your_pin">ENTER PIN</string>
+    <string name="keyguard_enter_your_password">ENTER PASSWORD</string>
+    <string name="keyguard_enter_your_pattern">DRAW PATTERN</string>
+</resources>

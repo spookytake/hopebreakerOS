@@ -72,13 +72,14 @@ while ($true) { adb wait-for-device; adb logcat -b all >> bootloop.txt }
 ## 8. hopebreakerOS modules
 Magisk → Modules → Install from storage:
 `hopebreaker-bootanim-magisk.zip`, `hopebreaker-ui-magisk.zip`, `hopebreaker-sounds-magisk.zip`,
-`hopebreaker-font-magisk.zip` → reboot.
+`hopebreaker-font-magisk.zip`, `hopebreaker-lockscreen-magisk.zip` → reboot.
+Lock screen wallpaper: Gallery → Pictures/hopebreakerOS → `wallpaper_lock.png` → set as lock screen.
 
 Icon pack: install Lawnchair (github.com/LawnchairLauncher/lawnchair), set it as Home app, install
 `hopebreakerOS-Icons.apk`, then Lawnchair settings → Theme → Icon style → Icon pack.
 
 ## Undo
 - A module: remove it in Magisk, or TWRP → Advanced → Terminal → `rm -rf /data/adb/modules/<id>`
-  (`hopebreaker_bootanim`, `hopebreaker_ui`, `hopebreaker_sounds`, `hopebreaker_font`).
+  (`hopebreaker_bootanim`, `hopebreaker_ui`, `hopebreaker_sounds`, `hopebreaker_font`, `hopebreaker_lockscreen`).
 - Splash: flash the original `up_param.tar` again.
 - Everything: Odin + stock firmware.

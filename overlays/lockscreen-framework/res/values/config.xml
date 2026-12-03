@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "hopebreaker-display" is registered in fonts.xml by the lockscreen module (Gamestation Display) -->
+<resources>
+    <string name="config_clockFontFamily" translatable="false">hopebreaker-display</string>
+    <string name="config_headlineFontFamily" translatable="false">hopebreaker-display</string>
+    <string name="config_headlineFontFamilyMedium" translatable="false">hopebreaker-display</string>
+</resources>
