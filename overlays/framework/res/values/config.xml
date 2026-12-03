@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- hopebreakerOS: no rounding anywhere, square icons -->
+<resources>
+    <dimen name="config_dialogCornerRadius">0dp</dimen>
+    <dimen name="config_bottomDialogCornerRadius">0dp</dimen>
+    <dimen name="config_buttonCornerRadius">0dp</dimen>
+    <dimen name="config_progressBarCornerRadius">0dp</dimen>
+    <dimen name="system_app_widget_background_radius">0dp</dimen>
+    <dimen name="system_app_widget_inner_radius">0dp</dimen>
+    <string name="config_icon_mask" translatable="false">"M0,0 L100,0 L100,100 L0,100 Z"</string>
+    <bool name="config_useRoundIcon">false</bool>
+</resources>

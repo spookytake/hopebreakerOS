@@ -1,0 +1,6 @@
+id=hopebreaker_sounds
+name=hopebreakerOS Sounds
+version=v1
+versionCode=1
+author=spookytake
+description=8-bit / PS1 style system sounds: lock, unlock, keyboard, camera, charging, low battery + hb_signal, hb_call, hb_wake tones.

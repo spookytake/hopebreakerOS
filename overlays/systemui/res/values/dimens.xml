@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- hopebreakerOS: square quick settings, notifications, sliders, power menu -->
+<resources>
+    <dimen name="qs_corner_radius">0dp</dimen>
+    <dimen name="qs_footer_action_corner_radius">0dp</dimen>
+    <dimen name="qs_security_footer_corner_radius">0dp</dimen>
+    <dimen name="notification_corner_radius">0dp</dimen>
+    <dimen name="notification_corner_radius_small">0dp</dimen>
+    <dimen name="notification_scrim_corner_radius">0dp</dimen>
+    <dimen name="rounded_slider_corner_radius">0dp</dimen>
+    <dimen name="rounded_slider_background_rounded_corner">0dp</dimen>
+    <dimen name="global_actions_corner_radius">0dp</dimen>
+</resources>

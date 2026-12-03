@@ -1,0 +1,6 @@
+id=hopebreaker_font
+name=hopebreakerOS Terminal Font
+version=v1
+versionCode=1
+author=spookytake
+description=System font -> Anonymous Pro (OFL), monospace terminal look with Cyrillic. Remove the module to get Roboto back.

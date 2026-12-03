@@ -1,0 +1,19 @@
+# build output
+dist/
+build/
+__pycache__/
+boot/bootanimation/
+boot/bootanimation.zip
+boot/audio.wav
+boot/preview.gif
+boot/preview.mp4
+sounds/out/
+sounds/sounds_demo.ogg
+wallpapers/*.png
+icons/pack/
+icons/icons_preview.png
+splash/*.tar
+splash/splash_preview.png
+# signing key: local only
+*.jks
+*.keystore
